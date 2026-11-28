@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="data/icons/hicolor/scalable/apps/io.github.altay301.Nezuyomi.svg" alt="Nezuyomi logo" width="360">
+  <img src="branding/logo.svg" alt="Nezuyomi logo: a hand-drawn mouse reading a book" width="360">
 </p>
 
 <h1 align="center">Nezuyomi</h1>
